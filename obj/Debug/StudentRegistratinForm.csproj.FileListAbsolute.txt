@@ -1,0 +1,9 @@
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\bin\Debug\StudentRegistratinForm.exe.config
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\bin\Debug\StudentRegistratinForm.exe
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\bin\Debug\StudentRegistratinForm.pdb
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\obj\Debug\StudentRegistratinForm.csprojAssemblyReference.cache
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\obj\Debug\StudentRegistratinForm.frmRegistration.resources
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\obj\Debug\StudentRegistratinForm.Properties.Resources.resources
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\obj\Debug\StudentRegistratinForm.csproj.GenerateResource.cache
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\obj\Debug\StudentRegistratinForm.exe
+C:\Users\lenovo\source\repos\StudentRegistratinForm\StudentRegistratinForm\obj\Debug\StudentRegistratinForm.pdb
